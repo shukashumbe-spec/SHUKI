@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillStrive | Challenge. Compete. Get Certified.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="global-video-bg">
+      <video class="bg-video" autoplay muted loop playsinline>
+        <source
+          src="https://cdn.coverr.co/videos/coverr-data-center-panoramic-view-1579/1080p.mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="video-grain"></div>
+      <div class="video-overlay"></div>
+    </div>
+
+    <header class="site-header glass">
+      <div class="brand">SkillStrive</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#certified">Get Certified</a>
+        <a href="#courses">Masterclasses</a>
+        <a href="#sponsors">Sponsorship</a>
+      </nav>
+      <button class="cta-button" data-scroll="#categories">Join the Arena</button>
+    </header>
+
+    <main>
+      <section id="home" class="panel home-panel active">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-programmer-working-with-code-1566/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Community-Powered Competition Platform</p>
+          <h1>Challenge Your Skills. Rise with SkillStrive.</h1>
+          <p>
+            Step into weekly coding, design, and finance battles with a global community.
+            Level up through live leaderboards, elite mentor masterclasses, and verified digital certificates.
+          </p>
+          <div class="hero-actions">
+            <button class="cta-button" data-scroll="#leaderboard">View Top Performers</button>
+            <button class="ghost-button" data-scroll="#courses">Explore Courses</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="categories" class="panel">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-typing-while-programming-1572/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Category Arenas</p>
+          <h2>Choose your battleground</h2>
+          <div class="tabs" role="tablist" aria-label="Challenge categories">
+            <button class="tab active" data-category="coding">Coding</button>
+            <button class="tab" data-category="design">Design</button>
+            <button class="tab" data-category="finance">Finance</button>
+          </div>
+          <div id="categoryCards" class="category-grid"></div>
+        </div>
+      </section>
+
+      <section id="leaderboard" class="panel">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-time-lapse-of-a-city-at-night-1565/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Live Rankings</p>
+          <h2>Real-time leaderboards</h2>
+          <p class="subtext">
+            Scores update automatically every few seconds to keep the competition electric.
+          </p>
+          <div class="leaderboard-wrap">
+            <div>
+              <h3>Coding League</h3>
+              <ul id="codingBoard" class="leader-list"></ul>
+            </div>
+            <div>
+              <h3>Design League</h3>
+              <ul id="designBoard" class="leader-list"></ul>
+            </div>
+            <div>
+              <h3>Finance League</h3>
+              <ul id="financeBoard" class="leader-list"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="certified" class="panel">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-modern-office-space-1574/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Credential Advantage</p>
+          <h2>Get Certified</h2>
+          <p>
+            Earn blockchain-verified digital certificates for top placements and completed challenge tracks.
+            Share your credential wallet link with recruiters, clients, and collaborators.
+          </p>
+          <div class="cert-grid">
+            <article>
+              <h4>Proof of Excellence</h4>
+              <p>Timestamped certificates prove mastery in competitive scenarios, not just coursework.</p>
+            </article>
+            <article>
+              <h4>Employer-ready Portfolios</h4>
+              <p>Showcase challenge submissions, rankings, and certificate metadata in one profile.</p>
+            </article>
+            <article>
+              <h4>Global Recognition</h4>
+              <p>SkillStrive credentials are built to be verifiable and portable across hiring platforms.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="courses" class="panel">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-creative-team-at-work-1560/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Paid Masterclasses</p>
+          <h2>Course catalog</h2>
+          <div class="course-grid" id="courseGrid"></div>
+        </div>
+      </section>
+
+      <section id="sponsors" class="panel">
+        <div class="section-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-close-up-of-money-counting-machine-1575/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <div class="content glass reveal">
+          <p class="eyebrow">Build with our community</p>
+          <h2>Sponsorship & Partners</h2>
+          <p>
+            Partner with SkillStrive to sponsor challenge tracks, recruit elite talent, and co-host
+            innovation sprints that reach high-performing learners worldwide.
+          </p>
+          <div class="sponsor-cards">
+            <article>
+              <h4>Brand Visibility</h4>
+              <p>Feature your company in challenge pages, livestream finals, and winner spotlights.</p>
+            </article>
+            <article>
+              <h4>Talent Pipeline</h4>
+              <p>Access verified top performers in coding, design, and finance via curated showcases.</p>
+            </article>
+            <article>
+              <h4>Co-created Programs</h4>
+              <p>Launch custom challenge campaigns aligned to your tools and business goals.</p>
+            </article>
+          </div>
+          <button class="cta-button">Become a Sponsor</button>
+        </div>
+      </section>
+    </main>
+
+    <aside class="slide-nav" aria-label="Section navigation">
+      <button class="dot active" data-target="#home"></button>
+      <button class="dot" data-target="#categories"></button>
+      <button class="dot" data-target="#leaderboard"></button>
+      <button class="dot" data-target="#certified"></button>
+      <button class="dot" data-target="#courses"></button>
+      <button class="dot" data-target="#sponsors"></button>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
